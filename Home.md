@@ -1,1 +1,1 @@
-Welcome to the RacesOrigins wiki!
+Welcome to the Races Origins addon wiki!
