@@ -1,2 +1,1 @@
-1
-***
+# [Human](https://github.com/wirTosh/RacesOrigins/wiki/Human)***
